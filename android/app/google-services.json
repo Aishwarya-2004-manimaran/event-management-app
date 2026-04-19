@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "969244510283",
+    "project_id": "eventapp-67982",
+    "storage_bucket": "eventapp-67982.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969244510283:android:1b7e4178d79e105f51a5ce",
+        "android_client_info": {
+          "package_name": "com.example.event_management_app_using_flutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "969244510283-e6kvsq5o1k2g8oc2qc13dpkkkej81dvu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.event_management_app_using_flutter",
+            "certificate_hash": "1b3a2d2897cdd5bfaacc6e2c41ffcc232e946fc0"
+          }
+        },
+        {
+          "client_id": "969244510283-v1tusbel43gb909cg86l3e2r5osaq8vk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkZLBm110eYtoMuxNgiDlFXWMI4osrPGg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "969244510283-v1tusbel43gb909cg86l3e2r5osaq8vk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
